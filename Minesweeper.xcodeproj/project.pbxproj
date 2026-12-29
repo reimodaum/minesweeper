@@ -1,0 +1,486 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1372E50E451193B694D93239 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120A846EB0AA31D0EA4A23ED /* Preferences.swift */; };
+		24B6C6ACE35A2E370BE255EC /* GameViewMouseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C20446336586EB826E5EC04E /* GameViewMouseTests.swift */; };
+		2AFF77DB6558B47F5C871F63 /* Difficulty.swift in Sources */ = {isa = PBXBuildFile; fileRef = 714DF3636AC63A512F983377 /* Difficulty.swift */; };
+		34FF5106A764E1FB165A0593 /* ClassicDrawing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F3CD99B0EF505B5FED92CB /* ClassicDrawing.swift */; };
+		51FAD35A600E88BFEA63C431 /* CustomDifficultyForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = D689FAAFDE535D2E6F9FD1A6 /* CustomDifficultyForm.swift */; };
+		58919CD70E1E76581EA30793 /* MainMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B5D17E2BEA9175C98182F15 /* MainMenu.swift */; };
+		6E6E2AA1158ECEF3206D4D8D /* Minefield.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37243790259CF07DF1202A82 /* Minefield.swift */; };
+		AAFEA4CBB27E4087F56BBAA8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AFBC5620467ECE2D7728E95B /* Assets.xcassets */; };
+		D6E5ADFEBE3ACA141E77CCA4 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 119BF2332905497FE65FB39F /* GameView.swift */; };
+		D7D37303630F2061D3C60ABB /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E226FDDC262A7CF0990E825 /* main.swift */; };
+		E63200CB7B3E1E606B82AB39 /* MinefieldTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6E8D62A4C27C00704C63341 /* MinefieldTests.swift */; };
+		F0501DBA219A335BEA9E6608 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5DD32325C6559FE36C4A388 /* AppDelegate.swift */; };
+		F3B341BA8E6064312F9119D0 /* PreferencesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9022B5A2BF73FA6AD52E2D0 /* PreferencesTests.swift */; };
+		F9AE0840455EB8BA0025C3C3 /* BoardLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5691ACAF75590C2EA7ECC2A /* BoardLayout.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E50347191E7CC260577B8347 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7691DD0D49DA693072CEEC07 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6A294A0F171CC7F2DBBDE630;
+			remoteInfo = Minesweeper;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		119BF2332905497FE65FB39F /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		120A846EB0AA31D0EA4A23ED /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		1B5D17E2BEA9175C98182F15 /* MainMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenu.swift; sourceTree = "<group>"; };
+		2E226FDDC262A7CF0990E825 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		37243790259CF07DF1202A82 /* Minefield.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Minefield.swift; sourceTree = "<group>"; };
+		516F04A2A12539753FF08617 /* Minesweeper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Minesweeper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		714DF3636AC63A512F983377 /* Difficulty.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Difficulty.swift; sourceTree = "<group>"; };
+		98F3CD99B0EF505B5FED92CB /* ClassicDrawing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassicDrawing.swift; sourceTree = "<group>"; };
+		AFBC5620467ECE2D7728E95B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B5691ACAF75590C2EA7ECC2A /* BoardLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardLayout.swift; sourceTree = "<group>"; };
+		B9022B5A2BF73FA6AD52E2D0 /* PreferencesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesTests.swift; sourceTree = "<group>"; };
+		C01F5335E1A0D67861F5B018 /* MinesweeperTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MinesweeperTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C20446336586EB826E5EC04E /* GameViewMouseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewMouseTests.swift; sourceTree = "<group>"; };
+		C5DD32325C6559FE36C4A388 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C6E8D62A4C27C00704C63341 /* MinefieldTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MinefieldTests.swift; sourceTree = "<group>"; };
+		D689FAAFDE535D2E6F9FD1A6 /* CustomDifficultyForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomDifficultyForm.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		152B267894891BC7D804089C = {
+			isa = PBXGroup;
+			children = (
+				6A62128A4F5AD67FF89420C9 /* Minesweeper */,
+				CD3DD2DC0C42270DE0445263 /* MinesweeperTests */,
+				996722E2496107DBB7D31DE1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6A62128A4F5AD67FF89420C9 /* Minesweeper */ = {
+			isa = PBXGroup;
+			children = (
+				AFBC5620467ECE2D7728E95B /* Assets.xcassets */,
+				FFECF7744342143C8DE06017 /* App */,
+				CFAFB1E4E8713FE0A31EF036 /* Model */,
+				FC7F3ECA142CA21A3F9DB819 /* View */,
+			);
+			path = Minesweeper;
+			sourceTree = "<group>";
+		};
+		996722E2496107DBB7D31DE1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				516F04A2A12539753FF08617 /* Minesweeper.app */,
+				C01F5335E1A0D67861F5B018 /* MinesweeperTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CD3DD2DC0C42270DE0445263 /* MinesweeperTests */ = {
+			isa = PBXGroup;
+			children = (
+				C20446336586EB826E5EC04E /* GameViewMouseTests.swift */,
+				C6E8D62A4C27C00704C63341 /* MinefieldTests.swift */,
+				B9022B5A2BF73FA6AD52E2D0 /* PreferencesTests.swift */,
+			);
+			path = MinesweeperTests;
+			sourceTree = "<group>";
+		};
+		CFAFB1E4E8713FE0A31EF036 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				714DF3636AC63A512F983377 /* Difficulty.swift */,
+				37243790259CF07DF1202A82 /* Minefield.swift */,
+				120A846EB0AA31D0EA4A23ED /* Preferences.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		FC7F3ECA142CA21A3F9DB819 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				B5691ACAF75590C2EA7ECC2A /* BoardLayout.swift */,
+				98F3CD99B0EF505B5FED92CB /* ClassicDrawing.swift */,
+				119BF2332905497FE65FB39F /* GameView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		FFECF7744342143C8DE06017 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C5DD32325C6559FE36C4A388 /* AppDelegate.swift */,
+				D689FAAFDE535D2E6F9FD1A6 /* CustomDifficultyForm.swift */,
+				2E226FDDC262A7CF0990E825 /* main.swift */,
+				1B5D17E2BEA9175C98182F15 /* MainMenu.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0ECF72F4A63503E5C0C15341 /* MinesweeperTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B6752FAA48255E5D4340127 /* Build configuration list for PBXNativeTarget "MinesweeperTests" */;
+			buildPhases = (
+				6FED09639AB5515AC90F3371 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2A5A340554ED08E18D64897B /* PBXTargetDependency */,
+			);
+			name = MinesweeperTests;
+			packageProductDependencies = (
+			);
+			productName = MinesweeperTests;
+			productReference = C01F5335E1A0D67861F5B018 /* MinesweeperTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6A294A0F171CC7F2DBBDE630 /* Minesweeper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E985CE32A776612D1C16E12D /* Build configuration list for PBXNativeTarget "Minesweeper" */;
+			buildPhases = (
+				8A0476CF2785C2222AE9FAD7 /* Sources */,
+				B8DD5CAA28263A0FB564785D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Minesweeper;
+			packageProductDependencies = (
+			);
+			productName = Minesweeper;
+			productReference = 516F04A2A12539753FF08617 /* Minesweeper.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7691DD0D49DA693072CEEC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0ECF72F4A63503E5C0C15341 = {
+						ProvisioningStyle = Manual;
+					};
+					6A294A0F171CC7F2DBBDE630 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = B7C2A9FD92F5E32AB0788BB6 /* Build configuration list for PBXProject "Minesweeper" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 152B267894891BC7D804089C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 996722E2496107DBB7D31DE1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6A294A0F171CC7F2DBBDE630 /* Minesweeper */,
+				0ECF72F4A63503E5C0C15341 /* MinesweeperTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B8DD5CAA28263A0FB564785D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAFEA4CBB27E4087F56BBAA8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6FED09639AB5515AC90F3371 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24B6C6ACE35A2E370BE255EC /* GameViewMouseTests.swift in Sources */,
+				E63200CB7B3E1E606B82AB39 /* MinefieldTests.swift in Sources */,
+				F3B341BA8E6064312F9119D0 /* PreferencesTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A0476CF2785C2222AE9FAD7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0501DBA219A335BEA9E6608 /* AppDelegate.swift in Sources */,
+				F9AE0840455EB8BA0025C3C3 /* BoardLayout.swift in Sources */,
+				34FF5106A764E1FB165A0593 /* ClassicDrawing.swift in Sources */,
+				51FAD35A600E88BFEA63C431 /* CustomDifficultyForm.swift in Sources */,
+				2AFF77DB6558B47F5C871F63 /* Difficulty.swift in Sources */,
+				D6E5ADFEBE3ACA141E77CCA4 /* GameView.swift in Sources */,
+				58919CD70E1E76581EA30793 /* MainMenu.swift in Sources */,
+				6E6E2AA1158ECEF3206D4D8D /* Minefield.swift in Sources */,
+				1372E50E451193B694D93239 /* Preferences.swift in Sources */,
+				D7D37303630F2061D3C60ABB /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2A5A340554ED08E18D64897B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6A294A0F171CC7F2DBBDE630 /* Minesweeper */;
+			targetProxy = E50347191E7CC260577B8347 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		07FC5E64FAB25BBFE02345D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		481035A102EA8040CC9D29DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Minesweeper;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.puzzle-games";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.daum.minesweeper;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		5284FEF898C6F8FF3F7A249B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		8B212A2409F85B334461D436 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Minesweeper;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.puzzle-games";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.daum.minesweeper;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		B9CC60813D99F4B6775B7257 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.daum.MinesweeperTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Minesweeper.app/Contents/MacOS/Minesweeper";
+			};
+			name = Debug;
+		};
+		F0635901C0E0327D977B2BC5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.daum.MinesweeperTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Minesweeper.app/Contents/MacOS/Minesweeper";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3B6752FAA48255E5D4340127 /* Build configuration list for PBXNativeTarget "MinesweeperTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9CC60813D99F4B6775B7257 /* Debug */,
+				F0635901C0E0327D977B2BC5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B7C2A9FD92F5E32AB0788BB6 /* Build configuration list for PBXProject "Minesweeper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				07FC5E64FAB25BBFE02345D0 /* Debug */,
+				5284FEF898C6F8FF3F7A249B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E985CE32A776612D1C16E12D /* Build configuration list for PBXNativeTarget "Minesweeper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8B212A2409F85B334461D436 /* Debug */,
+				481035A102EA8040CC9D29DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7691DD0D49DA693072CEEC07 /* Project object */;
+}
